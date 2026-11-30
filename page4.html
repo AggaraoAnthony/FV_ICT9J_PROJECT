@@ -1,3 +1,4 @@
+<!-- SW #1 CODE -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -10,12 +11,12 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 12px 24px;
+      padding: 12px 24px 7px;
     }
 
     header img {
       height: 60px;
-      margin: 15px;
+      margin: 10px;
     }
 
     nav {
@@ -41,7 +42,7 @@
     hr{
       margin: 0;
       opacity: 1;
-      height: 10px;
+      height: 5px;
       border: 0;
       background:#015F74;
     }
@@ -51,6 +52,16 @@
       padding: 12px;
       border-radius: 50px;
     }
+
+    main {
+      display: flex;
+      justify-content: center;
+      padding: 0 16px;
+    }
+    /* YT TUT */
+    main > .col-lg-5 {
+      margin-top: 48px;
+    }
   </style>
 </head>
 <body>
@@ -58,7 +69,6 @@
     <a href="#"><img src="Screenshot_2026-10-21_121143-removebg-preview.png" alt="OBMC-LOGO" class=""></a>
     <nav>
       <a href="index.html" id="HOME">Home</a>
-      <a href="page2(1).html" id="Campuses">Campuses</a>
       <a href="page2.html" id="COURSES">Courses Offer</a>
       <a href="page3.html" id="ENROLL">Enroll Now</a>
       <a href="page4.html" id="CONTACT-US">Contact Us</a>
@@ -70,23 +80,60 @@
 
   <main>
 
-    <div class="container-fluid p-0 m-0">
-
-          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvxn_NitFmoNoEjxZ8GnAJS2_fVxBy9c9WUFhoK4swyI1tMzzVI1hTg2T9&s=10" alt="FAIRVIEW_CAMPUS" class="img-fluid w-100">
-
-    </div>
-
-    <div class="container mt-4">
-      
-      <img src="" alt="">
-
-
-      <h1 class="text-center">OB MONTESSORI CENTER</h1>
-    </div>
+              <div class="col-lg-5">
+            <div class="p-3">
+              <h3 class="text-center" style="color: #005F72; font-weight: bold;">Contact Us</h3>
+              <p class="text-center" style="color: #015F74; font-weight: 500;">Have a Question? Send a message for a feedback!</p>
+              <form>
+                <div class="mb-2">
+                  <label for="contact-name" class="form-label">Name</label>
+                  <input type="text" class="form-control" id="contact-name" placeholder="Anthony, Ulrich, Adam">
+                </div>
+                <div class="mb-2">
+                  <label for="contact-email" class="form-label">Email</label>
+                  <input type="email" class="form-control" id="contact-email" placeholder="ulrichadamanthony.obmontessori.edu.ph@gmail.com.com">
+                </div>
+                <div class="mb-2">
+                  <label for="contact-message" class="form-label">Message</label>
+                  <textarea class="form-control" id="contact-message" rows="2" placeholder="How can we help?"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                <p class="text-center mt-3">CONTACT : PHONE NUMBER: +63 2 8722 9720 to 26 IF MORE PROBLEMS ACCURED.</p>
+                <p class="text-center mt-3">CONTACT : ADDRESS:  3 Eisenhower St., Bgy. Greenhills, San Juan City, Metro Manila, Philippines. IF MORE PROBLEMS ACCURED.</p>
+              </form>
+            </div>
+          </div>
 
   </main>
     
+  <hr class="mt-3">
 
+  <div class="container-fluid">
+      <div class="row">
+        <div class="col">
+        
+          <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/a23158c8-e745-46c5-9df6-a590c69c9c58/OBMC+-+60TH+LOGO+-+DIAMOND+SLOGAN+-+APPROVED+-+2026+FA_OBMC+-+COLOR+VERTICAL.png" alt="obmc logo" class="img-fluid mt-5" style="height: 350px; margin-left: 90px;">
+
+        </div>
+
+
+
+        <div class="col mt-5">
+          <h1>Locations</h1>
+          <p id="p">Fairview</p>
+          <p id="p">Las Pinas</p>
+          <p id="p">Sta Ana</p>
+          <p id="p">Greenhills</p>
+          <p id="p">Angeles</p>
+        </div>
+
+        <div class="col mt-5">
+          <h1>Contact</h1>
+          <p id="p1">09176397989</p>
+          <p id="p1">anthonyaggarao1@gmail.com</p>          
+
+        </div>
+    </div>
 
 </body>
 </html>
