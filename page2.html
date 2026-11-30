@@ -1,3 +1,4 @@
+<!-- AI USED : 3 -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,16 +7,21 @@
   <title>Q2 PROJECT</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <style>
+    body {
+      background-color: #f1f3f5;
+    }
+
     header {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 12px 24px;
+      padding: 12px 24px 7px;
+      background-color: white;
     }
 
     header img {
       height: 60px;
-      margin: 15px;
+      margin: 10px;
     }
 
     nav {
@@ -38,18 +44,93 @@
       text-decoration: underline;
       text-underline-offset: 8px;
     }
-    hr{
+    hr {
+      height: 5px;
       margin: 0;
-      opacity: 1;
-      height: 10px;
       border: 0;
-      background:#015F74;
+      background-color: #015F74;
+      opacity: 1;
     }
+
+    .heading {
+      padding-top: 20px;
+      background-color: white;
+      text-align: center;
+    }
+
+    .heading h1 {
+      display: inline-block;
+      margin: 0 0 20px;
+      border: 0;
+      color: #015F74;
+      font-size: 60px;
+      font-weight: bold;
+    }
+
+    .stripes div {
+      height: 10px;
+    }
+
+    .yellow {
+      background-color: #f4d45c;
+    }
+
+    .blue {
+      background-color: #0878a5;
+    }
+
+    .pink {
+      background-color: #cc3676;
+    }
+
+    main {
+      min-height: 100vh;
+      padding: 18px 35px;
+      background-color: white;
+    }
+
+    main h2 {
+      margin: 0;
+      font-size: 44px;
+      font-weight: normal;
+      color: #005F72;
+    }
+    /* AI USED, told gemini what to do, and what aspect ratio does, i lost the prompt 💀 */
+    .images img {
+      width: 100%;
+      aspect-ratio: 1.6 / 1;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    .images {
+      margin-top: 30px;
+    }
+    /* YOUTUBE TUT */
+    .images .row > div {
+      text-align: center;
+    }
+
+    .label {
+      display: inline-block;
+      margin: 8px 0 0;
+      padding: 4px 14px;
+      border: 3px solid #f4d45c;
+      border-radius: 25px;
+      background-color: #123f78;
+      color: white;
+      font-weight: bold;
+    }
+
     #MYPORTAL{
       background-color: #015F74;
       color: white;
       padding: 12px;
       border-radius: 50px;
+    }
+    #p3{
+    color: #0E5B70;
+    font-weight: 500;
     }
   </style>
 </head>
@@ -58,7 +139,6 @@
     <a href="#"><img src="Screenshot_2026-10-21_121143-removebg-preview.png" alt="OBMC-LOGO" class=""></a>
     <nav>
       <a href="index.html" id="HOME">Home</a>
-      <a href="page2(1).html" id="Campuses">Campuses</a>
       <a href="page2.html" id="COURSES">Courses Offer</a>
       <a href="page3.html" id="ENROLL">Enroll Now</a>
       <a href="page4.html">Contact Us</a>
@@ -66,25 +146,83 @@
     </nav>
   </header>
 
-  <hr class="border-5">
+  <hr>
+
+  <section class="heading">
+    <h1>COURSES OFFER</h1>
+    <div class="stripes">
+      <div class="yellow"></div>
+      <div class="blue"></div>
+      <div class="pink"></div>
+    </div>
+  </section>
 
   <main>
-
-    <div class="container-fluid p-0 m-0">
-
-          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvxn_NitFmoNoEjxZ8GnAJS2_fVxBy9c9WUFhoK4swyI1tMzzVI1hTg2T9&s=10" alt="FAIRVIEW_CAMPUS" class="img-fluid w-100">
-
-    </div>
-
-    <div class="container mt-4">
-      
-      <img src="" alt="">
-
-
-      <h1 class="text-center">OB MONTESSORI CENTER</h1>
+    <h2 class="text-center" style="font-weight: 600;">Educational Offers</h2>
+    <p class="text-center mt-3" id="p3"> Come and discover how our classrooms, artistically enhanced by the design team of NAZARENO / LICHAUCO, support the philosophy and educational method of Dr. Maria Montessori. Each classroom has materials and spaces that encourage independent learning, collaboration, creativity, and hands-on activities to foster an environment where students can thrive.</p>
+    <!-- AS PREVIOUSLY SAID AI USED. SAME THING AS PAGE 1. G ELEMENT AI USED. -->
+    <div class="container images">
+      <div class="row row-cols-1 row-cols-md-3 g-3">
+        <div class="col">
+          <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/8048edd1-98cc-42df-b46b-905a84cd33dc/CASA+PROGRAM+5+-+18+copy.jpg" alt="CASA">
+          <p class="label">Casa Age (3-5)</p>
+        </div>
+        <div class="col">
+          <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/657faeff-12bc-4b51-8191-a96f7179912d/PRIMARY+PROGRAM+4+-+RAF07977.JPG" alt="PRIMARY">
+          <p class="label">Primary (6-8)</p>
+        </div>
+        <div class="col">
+          <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/308f6785-a4ae-4970-a7ef-8a3236344bff/JAR_2646a.jpg" alt="INTERMED">
+          <p class="label">Intermediate (9-12)</p>
+        </div>
+      </div>
+      <div class="row justify-content-center g-3 mt-0">
+        <div class="col-12 col-md-4">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5S4Db7YNRep7Euy5sV4VCHFZPo5LnvCW3uFlglFceWUXgLhEeOkAt3qn7&s=10" alt="JUNIOR HIGH SCHOOL">
+          <p class="label">Junior High (13-16)</p>
+        </div>
+        <div class="col-12 col-md-4">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhvo_T5tVCEG_5AVF_aq1NK4L5cSBR2UHLdTdrGcNvXicTO8b7_lNUUa8&s=10" alt="SENIOR HIGH SCHOOL">
+          <p class="label">Senior High (17-18)</p>
+        </div>
+      </div>
     </div>
 
   </main>
+      <div class="stripes">
+      <div class="yellow"></div>
+      <div class="blue"></div>
+      <div class="pink"></div>
+    </div>
+  <div class="container-fluid">
+      <div class="row">
+        <div class="col">
+        
+          <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/a23158c8-e745-46c5-9df6-a590c69c9c58/OBMC+-+60TH+LOGO+-+DIAMOND+SLOGAN+-+APPROVED+-+2026+FA_OBMC+-+COLOR+VERTICAL.png" alt="obmc logo" class="img-fluid mt-5" style="height: 350px; margin-left: 90px;">
+
+        </div>
+
+
+
+        <div class="col mt-5">
+          <h1>Locations</h1>
+          <p id="p">Fairview</p>
+          <p id="p">Las Pinas</p>
+          <p id="p">Sta Ana</p>
+          <p id="p">Greenhills</p>
+          <p id="p">Angeles</p>
+        </div>
+
+        <div class="col mt-5">
+          <h1>Contact</h1>
+          <p id="p1">09176397989</p>
+          <p id="p1">anthonyaggarao1@gmail.com</p>          
+
+        </div>
+    </div>
+
+
+    </div>
     
 
 
